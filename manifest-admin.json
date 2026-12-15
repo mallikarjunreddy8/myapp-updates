@@ -1,12 +1,8 @@
 {
- "v": 29923640,
- "zip": "myapp-update-29923640.zip",
- "sha256": "534ff400ca25211f0e58b1ec3218236cad7dee10c5cf9f97610ba959eff89d9b",
- "sig": "1be6794235024d5d8e4748ce4e3b96514746edd4331f418a0ed32160cc309e125645022d88e63cec1252c1a25868437b1277e79e1bdb344b7f03c058044a2505",
- "size": 589565,
- "minApk": 29923631,
- "notes": "Faster sync: about 15 seconds instead of minutes (reads each page as soon as its table is there)",
- "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
- "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/main/My-App.apk",
- "apkCR": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/CR-Portal.apk"
+  "v": 29955163,
+  "minApk": 29955171,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/0cf4a55e1398ad84c232201f64655723aac7ed01/My-App.apk",
+  "size": 23904809,
+  "apkSha256": "2524f965d9e576dd068f97f72da1321f43b0d3687b12b07a7e7a80b457b0ed0f",
+  "notes": "Admin Portal 3.0.5. Install the signed APK for both portal syncs, current semester updates and the new home screen. Open the download while signed in to GitHub."
 }
