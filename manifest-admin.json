@@ -1,11 +1,11 @@
 {
-  "v": 29956399,
+  "v": 29956400,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 2864,
+  "size": 3432,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "AUMS sync waits for slow reports and retries once. An empty read keeps saved data.",
-  "zip": "admin-ui-29956399.zip",
-  "sha256": "50e5587e5ba72c43478bf4ecaa47a6aa8c16d588daf5c5acd0926afe272e1ac7",
-  "sig": "8d4420c64e505dba51bb50cf2bd9374edd066d7dfe069f1463fafb057580ebf437543b1cab4384edb0f22607bfef468b0aab69f4091b433953b2e33a7c372f0b"
+  "notes": "New Color cards theme in Settings. Campus cards and Color grid are still available.",
+  "zip": "admin-ui-29956400.zip",
+  "sha256": "125184e0fa35aeaa8f5e122479915096dde0e5853063ba7c381daaed7f0cf31d",
+  "sig": "4948544a5622e88b443efd37e7c3f4ee8a8a610d59eab82deee51f12612eda90804efd774d836251592742849724f9c470a3f9168dd412cedaf562304990250f"
 }
