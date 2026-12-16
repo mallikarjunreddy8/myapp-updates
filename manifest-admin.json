@@ -1,8 +1,8 @@
 {
-  "v": 29956349,
-  "minApk": 29956350,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/831958eadda4e55dde147467995582865336f2a0/My-App.apk",
-  "size": 23949984,
-  "apkSha256": "46017700799a77c9c0112b36d3f41071822cfa9348bb3564720b853dabb9a8dd",
-  "notes": "Admin 3.0.19 restores the 3.0.16 interface, scrolling and sign-in behavior. Sign in to GitHub to download the private update. Install over the existing app to keep your data."
+  "v": 29956363,
+  "minApk": 29956364,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/386d23182febe6b8c1fb30ee67175138b650ab6e/My-App.apk",
+  "size": 23950614,
+  "apkSha256": "75cdb9303b19867e3f75ae9385ee65805765fe8aca242b19f1b5979791fee259",
+  "notes": "Admin 3.0.22. Reuse saved AUMS sign-in and open phone reports with the 3.0.16 tables, zoom and retry controls. Sign in to GitHub to download this private update."
 }
