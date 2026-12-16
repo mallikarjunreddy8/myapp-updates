@@ -1,8 +1,8 @@
 {
-  "v": 29956363,
-  "minApk": 29956364,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/386d23182febe6b8c1fb30ee67175138b650ab6e/My-App.apk",
-  "size": 23950614,
-  "apkSha256": "75cdb9303b19867e3f75ae9385ee65805765fe8aca242b19f1b5979791fee259",
-  "notes": "Admin 3.0.22. Reuse saved AUMS sign-in and open phone reports with the 3.0.16 tables, zoom and retry controls. Sign in to GitHub to download this private update."
+  "v": 29956373,
+  "minApk": 29956376,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/1f114f4812c0c20fcbe26b62ad4bb5704beb0d21/My-App.apk",
+  "size": 23950633,
+  "apkSha256": "51a885af7147ed29a2bceb36dcd7095c0dbed9c81beecc1c921e16a72255c35f",
+  "notes": "Admin 3.0.23 opens AUMS menus earlier and avoids restarting slow reports. Sign in to GitHub to download the private update."
 }
