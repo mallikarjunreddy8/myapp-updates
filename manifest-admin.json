@@ -1,8 +1,8 @@
 {
-  "v": 29956373,
-  "minApk": 29956376,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/1f114f4812c0c20fcbe26b62ad4bb5704beb0d21/My-App.apk",
-  "size": 23950633,
-  "apkSha256": "51a885af7147ed29a2bceb36dcd7095c0dbed9c81beecc1c921e16a72255c35f",
-  "notes": "Admin 3.0.23 opens AUMS menus earlier and avoids restarting slow reports. Sign in to GitHub to download the private update."
+  "v": 29956395,
+  "minApk": 29956396,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
+  "size": 23952943,
+  "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
+  "notes": "Admin 3.0.26 adds current semester alerts, pinned messages, credit recovery and improved AUMS retry. Sign in to GitHub to download the private update."
 }
