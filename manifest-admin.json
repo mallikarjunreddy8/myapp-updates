@@ -1,11 +1,11 @@
 {
-  "v": 29956397,
+  "v": 29956398,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 922,
+  "size": 1354,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "Grades & CGPA now fits the screen without the zoom toolbar. Portal zoom is unchanged.",
-  "zip": "admin-ui-29956397.zip",
-  "sha256": "8714dbe094a46b0ab8146d38e165098a7990c5c25679d627ff635f072b2c1924",
-  "sig": "383a3dfcb68ce76a656479419bf1c5e4c876a535a8b7205db896a102b78ca0c326148b10fd2ef948a21f362fee9fd82b14418e468934176249703f63da2bc600"
+  "notes": "Updates moved from Others to the home screen below Exams.",
+  "zip": "admin-ui-29956398.zip",
+  "sha256": "6331338a33ddfd02d10b4deb1bdf5c8db539ddd15d36c2b353655e41f561e2a0",
+  "sig": "8be66c3906fd1b606c6635e8c0c5cc5499f90490daa7d60ab4043ac3777c3eadd0667ed4748f3ce43a41c54ccad387f9479bf7f3594f79a64992bee9da5e4109"
 }
