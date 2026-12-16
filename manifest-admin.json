@@ -1,11 +1,11 @@
 {
-  "v": 29956915,
+  "v": 29956916,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 6982,
+  "size": 3883,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "Admin installs: sorted students, merged reinstalls, first and latest dates, Excel import and copy.",
-  "zip": "admin-ui-29956915.zip",
-  "sha256": "7793510af77f28219607973437c0f2c2f062774d28d13e12dfc030620b501a61",
-  "sig": "8fa28fca331a9732e5f66481c62504885c0d40d16e92bf3883ee1e94c77615902de9a34b7ba0d05eea51b749cfb86c0f57775fadec97c9b345eaf9ef9e494502"
+  "notes": "Restores the previous Admin interface and features unchanged.",
+  "zip": "admin-ui-29956916.zip",
+  "sha256": "59d0e48b92bab4176a094df963a03d59cf9c28e38d13d5260772fd6e432dbea0",
+  "sig": "48faa5146681adb0654e89b5ee4a71092a86eb5054e9ed221498fa2424a61e0d9b892cd274bb29e66f9a52f7024176be832b24342807b2499f956135778d3408"
 }
