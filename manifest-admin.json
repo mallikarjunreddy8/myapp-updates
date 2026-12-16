@@ -1,11 +1,11 @@
 {
-  "v": 29956400,
+  "v": 29956832,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 3432,
+  "size": 3883,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "New Color cards theme in Settings. Campus cards and Color grid are still available.",
-  "zip": "admin-ui-29956400.zip",
-  "sha256": "125184e0fa35aeaa8f5e122479915096dde0e5853063ba7c381daaed7f0cf31d",
-  "sig": "4948544a5622e88b443efd37e7c3f4ee8a8a610d59eab82deee51f12612eda90804efd774d836251592742849724f9c470a3f9168dd412cedaf562304990250f"
+  "notes": "Color cards is now in Settings \u2192 Theme. Includes an Admin update check fix.",
+  "zip": "admin-ui-29956832.zip",
+  "sha256": "4de50a444b8bc37a59dbdd1bf8db0ac75411236165b887cb60933dc06fd30223",
+  "sig": "f301898b2841a0bcdee5fa2c543939255ff3264dabc52d8b2f0a407f81d018e04b349e5dbf3005224218770760fb3170de8ed6b8e09751ea3cea88e31f7abc0a"
 }
