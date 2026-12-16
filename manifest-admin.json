@@ -1,8 +1,8 @@
 {
-  "v": 29955163,
-  "minApk": 29955171,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/0cf4a55e1398ad84c232201f64655723aac7ed01/My-App.apk",
-  "size": 23904809,
-  "apkSha256": "2524f965d9e576dd068f97f72da1321f43b0d3687b12b07a7e7a80b457b0ed0f",
-  "notes": "Admin Portal 3.0.5. Install the signed APK for both portal syncs, current semester updates and the new home screen. Open the download while signed in to GitHub."
+  "v": 29956349,
+  "minApk": 29956350,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/831958eadda4e55dde147467995582865336f2a0/My-App.apk",
+  "size": 23949984,
+  "apkSha256": "46017700799a77c9c0112b36d3f41071822cfa9348bb3564720b853dabb9a8dd",
+  "notes": "Admin 3.0.19 restores the 3.0.16 interface, scrolling and sign-in behavior. Sign in to GitHub to download the private update. Install over the existing app to keep your data."
 }
