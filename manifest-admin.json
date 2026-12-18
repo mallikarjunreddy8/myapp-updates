@@ -1,8 +1,12 @@
 {
-  "v": 29960393,
+  "v": 29960410,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 23957057,
-  "notes": "Admin Portal 3.0.28. AUMS report recovery with Retry, grade and CGPA sync warnings, corrected marks with a compact source badge, and attendance percentages without rounding up. Install over your existing app to keep your data."
+  "size": 3422,
+  "notes": "Home Sync starts AUMS independently of myAmrita and shows its progress. Grade sync checks the latest available result when this semester is pending.",
+  "edition": "personal",
+  "zip": "admin-sync-29960410.zip",
+  "sha256": "7f0b4ac123bdc4222232bf568c7b3569d6edd980b1456720912157de2a950f46",
+  "sig": "3a0929db3151a2705a0b1d07eff0b01a44ee88bb87ba6d6271960446b7a6294c85a38c9a681f244d2e03339bfd7ddba400aa3f3183cb1128e7fa9d13752fec0f"
 }
