@@ -1,11 +1,11 @@
 {
-  "v": 29958125,
+  "v": 29958126,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 4032,
+  "size": 4443,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "Installs list now opens Sorted installs with one row per student and first and latest install dates.",
-  "zip": "admin-ui-29958125.zip",
-  "sha256": "9dc3cd8119c8d06a9933df2284ee1a801ad034dcb8e12606fd3bb0c05d3765ca",
-  "sig": "98129e67a59a9c8d40220e22925a96830e064f2e6335b3bc135baa266834e3342e53033b7e773db86763ce43afeb3ebe34fbe87f22e2cbdbcf02248b2c768b04"
+  "notes": "Admin AUMS marks refresh accepts formatted course headers and replaces changed scores.",
+  "zip": "admin-ui-29958126.zip",
+  "sha256": "ff54a942b57e4ef13dd4fa34fcd219644bc81c740b601f9458ac460280557e00",
+  "sig": "be542806bb8800f4bf4a060bf2cb522982e2ab0e0e02917798af516d4d8858e2b93203081e3553344e0e71e80b4925983041cf036aca7c4577919f872535eb09"
 }
