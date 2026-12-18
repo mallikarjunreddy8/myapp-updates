@@ -1,11 +1,8 @@
 {
-  "v": 29958127,
-  "minApk": 29956396,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 6027,
-  "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "Restores Admin updates and shows differing AUMS and myAmrita marks together without counting a quiz twice.",
-  "zip": "admin-ui-29958127.zip",
-  "sha256": "47eef86ad3b221c1e55965fe0cd78c7c4825022566aa27bd2b0e5fa5fae70ade",
-  "sig": "89ca66e72faa97d0f2566825831a28dbec4140fb212865e6a231066176f6b9524e8b7fc1cccf25e79677f4c90de152b100d4756b07d66265f9ed4660de463204"
+  "v": 29960393,
+  "minApk": 29960394,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
+  "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
+  "size": 23957057,
+  "notes": "Admin Portal 3.0.28. AUMS report recovery with Retry, grade and CGPA sync warnings, corrected marks with a compact source badge, and attendance percentages without rounding up. Install over your existing app to keep your data."
 }

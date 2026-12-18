@@ -1,8 +1,8 @@
 {
-  "v": 29956847,
-  "minApk": 29956851,
+  "v": 29960393,
+  "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
-  "apkSha256": "ca602b51a33597fc2993da007dbcc5832bda373c5dcd79ecf1de27024c194256",
-  "size": 23953191,
-  "notes": "Students Portal 3.0.27. AUMS Retry, one previous version, Color cards, semester alerts and credits. Install over the existing Student app to keep your data."
+  "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
+  "size": 23957075,
+  "notes": "Students Portal 3.0.28. AUMS report recovery with Retry, grade and CGPA sync warnings, corrected marks with a compact source badge, and attendance percentages without rounding up. Install over your existing app to keep your data."
 }
