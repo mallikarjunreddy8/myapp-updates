@@ -1,11 +1,11 @@
 {
-  "v": 29958126,
+  "v": 29958127,
   "minApk": 29956396,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/d7f70eb3cac38fc3befdf281057a6a401bb45be8/My-App.apk",
-  "size": 4443,
+  "size": 6027,
   "apkSha256": "aec4470885ed9688d9c2dbd2b39d8d1f4cc75a017283096859c6ccb10fadcfd2",
-  "notes": "Admin AUMS marks refresh accepts formatted course headers and replaces changed scores.",
-  "zip": "admin-ui-29958126.zip",
-  "sha256": "ff54a942b57e4ef13dd4fa34fcd219644bc81c740b601f9458ac460280557e00",
-  "sig": "be542806bb8800f4bf4a060bf2cb522982e2ab0e0e02917798af516d4d8858e2b93203081e3553344e0e71e80b4925983041cf036aca7c4577919f872535eb09"
+  "notes": "Restores Admin updates and shows differing AUMS and myAmrita marks together without counting a quiz twice.",
+  "zip": "admin-ui-29958127.zip",
+  "sha256": "47eef86ad3b221c1e55965fe0cd78c7c4825022566aa27bd2b0e5fa5fae70ade",
+  "sig": "89ca66e72faa97d0f2566825831a28dbec4140fb212865e6a231066176f6b9524e8b7fc1cccf25e79677f4c90de152b100d4756b07d66265f9ed4660de463204"
 }
