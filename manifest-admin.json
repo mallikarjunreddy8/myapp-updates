@@ -1,12 +1,12 @@
 {
-  "v": 29960410,
+  "v": 29960418,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 3422,
-  "notes": "Home Sync starts AUMS independently of myAmrita and shows its progress. Grade sync checks the latest available result when this semester is pending.",
+  "size": 3543,
+  "notes": "Simpler AUMS + myAmrita sync message. Give the myAmrita browser a few seconds to start after opening the app.",
   "edition": "personal",
-  "zip": "admin-sync-29960410.zip",
-  "sha256": "7f0b4ac123bdc4222232bf568c7b3569d6edd980b1456720912157de2a950f46",
-  "sig": "3a0929db3151a2705a0b1d07eff0b01a44ee88bb87ba6d6271960446b7a6294c85a38c9a681f244d2e03339bfd7ddba400aa3f3183cb1128e7fa9d13752fec0f"
+  "zip": "admin-sync-29960418.zip",
+  "sha256": "0763f9dd47c78842fa0ada289f864cf89fc93bf1626861911355f92cc0e74e70",
+  "sig": "7834ff3c87171599bac1ea0d6f843aba8d671d50e80fa3c555d9671633a527c21d6ff76ca7a896a4bb38a5ce48ea97cf47d31a44aad9b71cca6dbdbd87cf8d02"
 }
