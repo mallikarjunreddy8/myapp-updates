@@ -1,12 +1,12 @@
 {
-  "v": 29960418,
+  "v": 29960420,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 3543,
-  "notes": "Simpler AUMS + myAmrita sync message. Give the myAmrita browser a few seconds to start after opening the app.",
+  "size": 3622,
+  "notes": "Home Sync shows AUMS + myAmrita with elapsed seconds and the total time on completion.",
   "edition": "personal",
-  "zip": "admin-sync-29960418.zip",
-  "sha256": "0763f9dd47c78842fa0ada289f864cf89fc93bf1626861911355f92cc0e74e70",
-  "sig": "7834ff3c87171599bac1ea0d6f843aba8d671d50e80fa3c555d9671633a527c21d6ff76ca7a896a4bb38a5ce48ea97cf47d31a44aad9b71cca6dbdbd87cf8d02"
+  "zip": "admin-sync-29960420.zip",
+  "sha256": "fa120bb838c3c28471b4b4eb7122172f6fb80dca0d329738d7945bbec35b1902",
+  "sig": "a2204df02870e63789a1301178a1177539dd1d1007597ba6e7a54ced9208ca4062f4ea299b77b865e81d7fb145401efe155e7f36f4eafcc5aaacf6189fac980d"
 }
