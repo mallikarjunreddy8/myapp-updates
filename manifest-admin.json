@@ -1,12 +1,12 @@
 {
-  "v": 29961664,
+  "v": 29961672,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 13778,
-  "notes": "Type a name or roll number, select the student and send. No device code field in Admin.",
+  "size": 13866,
+  "notes": "App notices appear under Notifications \u2192 All. Only Admin can post. Use for non-private app information only.",
   "edition": "personal",
-  "zip": "admin-reports-29961664.zip",
-  "sha256": "8cd829a2e9e87c7695a34d09b9c8db914b62d03e09cb7b4ccf04efb345804703",
-  "sig": "e8e2c47a7e4bfe0cb09b8371109fb55cce4c840044aee4dc81ed9f82b91bccdfb6bce67868e15cb2b598aec4bae4922bc634f3079648bf122712cecbb1f4b807"
+  "zip": "admin-reports-29961672.zip",
+  "sha256": "f4ec808992cb1a977b07a7d48823407f78f19f9373576d2b85e51f866ea30e88",
+  "sig": "0ed692c816f6a48fade2bd5840d65d4355568d89a11147bba5da84b768b9d0dd8f56ec6273f2e55bb5e03a270d702a19de54cfc719629ebaec0dbcdc877b110f"
 }
