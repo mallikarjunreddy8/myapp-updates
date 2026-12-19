@@ -1,12 +1,12 @@
 {
-  "v": 29961390,
+  "v": 29961394,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 10617,
-  "notes": "View Grades shows a clear message when AUMS says semester results are not published yet.",
+  "size": 10745,
+  "notes": "View Grades now shows unpublished results in a larger box with bold text.",
   "edition": "personal",
-  "zip": "admin-reports-29961390.zip",
-  "sha256": "84939c1020bf8fc4f622ec720da6e399350b82a28dcef593b98d223cdf0bb744",
-  "sig": "a595437e2854344c8ade9beda294d22965ffa0977bfd2b66a7e6c869f557a6a32e0fb7ad0be0c9886c6365e4988bffc8cb1a6cfcd4e310ca18e57b278e2e0002"
+  "zip": "admin-reports-29961394.zip",
+  "sha256": "02c894a8f54536acd0f59d00fe4dd5b814210a37612335dab79e193f623220c4",
+  "sig": "8ae1917e9d166035b1f906e5e0174dfa2a222ccf066efddc4b082021ab9fe68f99b88fb1ffbcc5ce6b18fb451d5101f45f69f7ab240739f14179a78bf144bc06"
 }
