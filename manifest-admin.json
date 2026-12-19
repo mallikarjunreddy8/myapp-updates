@@ -1,12 +1,12 @@
 {
-  "v": 29961367,
+  "v": 29960928,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 8086,
-  "notes": "Others > AUMS: View Grades and View Marks open directly in the original AUMS portal.",
+  "size": 9522,
+  "notes": "Removed the AUMS retry note from Home, View Grades and View Marks. The Retry button remains available.",
   "edition": "personal",
-  "zip": "admin-reports-29961367.zip",
-  "sha256": "6be2c7fbe64827d6b3c28387fb421a9c272991238fcb0adcc21a905b643db1e6",
-  "sig": "52da43d0da602ae8a753497da566cf9aad92e1ebff32e0e5631aa6a0705b25578883d31456484a0d6b7b2609af96550ffbe6be8b4cf571abaf95ea448708d409"
+  "zip": "admin-reports-29960928.zip",
+  "sha256": "2aba7e6c52bf40e091fc7bac6e6e3c95a663f3e62196c9b87b7fd76225dc069e",
+  "sig": "427494ed3a314c795454715103f4ade477a882dd50b1f7f934f4d77378ac8815b9e565e6a0232f286da94e0dcdaff548498b1c7b9b2315be12dde504df10cd03"
 }
