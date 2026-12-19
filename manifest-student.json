@@ -1,12 +1,12 @@
 {
-  "v": 29961370,
+  "v": 29961642,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 8951,
-  "notes": "Restores the in-app AUMS grade and mark tables from build 29960928. No retry note on Home.",
+  "size": 10097,
+  "notes": "Tap Backlogs to see pending subjects. A later AUMS pass clears the count while keeping the original grade sheet.",
   "edition": "classmates",
-  "zip": "student-reports-29961370.zip",
-  "sha256": "e09ade7aabe66132a3fce9fcd742909a3d1d034abc32f09ee120fea01ff2f7a1",
-  "sig": "514af4125ea457f8e89ebac837a391523ede0e9049bbc11d7fab5436ccfd9824ab57c0dc43530375c8925f83979aa444b40c85c634b3cd69cd75a89421849b0d"
+  "zip": "student-reports-29961642.zip",
+  "sha256": "433e8ccd19ec874b8ddfff961d6c64c2de54d35544e8173f783fb7758c72b054",
+  "sig": "d6de03ee1748c00fc6233341ea192754d394473632331cd2950588397b7272b74bd00f30a1f3dd2b84676ce3d4269de924118fdfd60be7fa87338b037e089607"
 }
