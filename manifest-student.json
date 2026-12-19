@@ -1,12 +1,12 @@
 {
-  "v": 29960424,
+  "v": 29960879,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 3618,
-  "notes": "Sync starts AUMS independently and waits briefly for myAmrita after startup. Home shows elapsed time. Grades and CGPA refresh from the latest published semester when current results are pending.",
+  "size": 7049,
+  "notes": "Others > AUMS now opens View Grades and View Marks as live, scrollable reports with semester selection, automatic retry and a Full portal link.",
   "edition": "classmates",
-  "zip": "student-sync-29960424.zip",
-  "sha256": "38c549c6240b49cf71af3736d13f2910027ec1819b86f4f301ea226b91cec6dc",
-  "sig": "b25761081ec722c7a1616848e526b985c7fd2592f1bdf2695828f1d2106dd95fb80e69e28c1d568830dc982547f8690b2291b599271d4746ebd242f1fda37903"
+  "zip": "student-reports-29960879.zip",
+  "sha256": "1a3f53372c1d2a2a685f3884a80ffee09da1b15c311c511bc7f03e8cbace9a86",
+  "sig": "c61eedcf2d67ff8cb59885f2e763a67823d77dd98c7e4bf920bdf71ed806747163b0594d0fb334c6dbc78883abf09d89e887c7830eab9b439b735797b1ed4d0f"
 }

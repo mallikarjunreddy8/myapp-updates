@@ -1,12 +1,12 @@
 {
-  "v": 29960420,
+  "v": 29960879,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 3622,
-  "notes": "Home Sync shows AUMS + myAmrita with elapsed seconds and the total time on completion.",
+  "size": 7056,
+  "notes": "Others > AUMS now opens View Grades and View Marks as live, scrollable reports with semester selection, automatic retry and a Full portal link.",
   "edition": "personal",
-  "zip": "admin-sync-29960420.zip",
-  "sha256": "fa120bb838c3c28471b4b4eb7122172f6fb80dca0d329738d7945bbec35b1902",
-  "sig": "a2204df02870e63789a1301178a1177539dd1d1007597ba6e7a54ced9208ca4062f4ea299b77b865e81d7fb145401efe155e7f36f4eafcc5aaacf6189fac980d"
+  "zip": "admin-reports-29960879.zip",
+  "sha256": "a9c6aac7209e21d1272e6c3bcbb8990e7abb823d004b02fd86b36ca3e1598fbb",
+  "sig": "f9c8d0ed7defca59312dc0840ad84c5c8eb8f542ee45c8bd197c6bf06c3192b2b498ca54451f9aa56ddd65f0517d99dbf7e48257d45305410999e6f40e151005"
 }
