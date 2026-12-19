@@ -1,12 +1,12 @@
 {
-  "v": 29961642,
+  "v": 29961672,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 10097,
-  "notes": "Tap Backlogs to see pending subjects. A later AUMS pass clears the count while keeping the original grade sheet.",
+  "size": 10740,
+  "notes": "App notices appear under Notifications \u2192 All. Only Admin can post. Use for non-private app information only.",
   "edition": "classmates",
-  "zip": "student-reports-29961642.zip",
-  "sha256": "433e8ccd19ec874b8ddfff961d6c64c2de54d35544e8173f783fb7758c72b054",
-  "sig": "d6de03ee1748c00fc6233341ea192754d394473632331cd2950588397b7272b74bd00f30a1f3dd2b84676ce3d4269de924118fdfd60be7fa87338b037e089607"
+  "zip": "student-reports-29961672.zip",
+  "sha256": "c05c905a8d680d8ec0f63ae8fef301163fd3d4f7de209de22915a2334afb982d",
+  "sig": "4dac8434ce16d97902bbdf3d64f6e275662f4669823012a774725da231c5c9decfc2e9b15f270ccbad356162773a1d3feee184d98dbc25e81fad19f47d430b0b"
 }
