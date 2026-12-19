@@ -1,12 +1,12 @@
 {
-  "v": 29961672,
+  "v": 29961677,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 10740,
-  "notes": "App notices appear under Notifications \u2192 All. Only Admin can post. Use for non-private app information only.",
+  "size": 10742,
+  "notes": "Messages in the notification bell now show the label App notification.",
   "edition": "classmates",
-  "zip": "student-reports-29961672.zip",
-  "sha256": "c05c905a8d680d8ec0f63ae8fef301163fd3d4f7de209de22915a2334afb982d",
-  "sig": "4dac8434ce16d97902bbdf3d64f6e275662f4669823012a774725da231c5c9decfc2e9b15f270ccbad356162773a1d3feee184d98dbc25e81fad19f47d430b0b"
+  "zip": "student-reports-29961677.zip",
+  "sha256": "954bbab3d7158d888d69f469a2473a201eeb9097d2b0ef04dd9ffa50dfc75c43",
+  "sig": "2a9c5c46b170db9f6065358e7e6eba75a0cf7556b0f53e61ac167f45dc42d310b24cf68ee5b0f031560e870dfb3665cb62ceb1ebbacae982a3b94f028b38a905"
 }
