@@ -1,12 +1,12 @@
 {
-  "v": 29960889,
+  "v": 29960914,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 7987,
-  "notes": "Home Sync retries a failed portal once. AUMS can renew an expired session once. A small tip shows how to retry a blank report.",
+  "size": 9751,
+  "notes": "Message a student by roll number. Verify their device code on first send.",
   "edition": "personal",
-  "zip": "admin-reports-29960889.zip",
-  "sha256": "3a374d9a63a396989f7a5a235ebc44a540cca2db040c608e4e7e154d41321246",
-  "sig": "63b7fc2d06a78f98e3458f6bf400dfe3fcfacf5d917b72747eb8aab4ee7329db3c6a721d0f0753aed11c31488beaea09f7f316ba1dfd13576f71752af7857a0a"
+  "zip": "admin-reports-29960914.zip",
+  "sha256": "864ca5daf7e648b54ca2af66b8dc0e6b08db688769658d2c4a6b4033b3f378e9",
+  "sig": "8131e1864ec550a206a1a71b0b98f47c8a8a26ea40a6ecbc6ae4af0e807607782747d67a2fa169069871477d83e1bc3093892579b2a4cd0e79db8b773b038c09"
 }

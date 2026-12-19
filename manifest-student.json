@@ -1,12 +1,12 @@
 {
-  "v": 29960889,
+  "v": 29960914,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 7977,
-  "notes": "Home Sync retries a failed portal once. AUMS can renew an expired session once. A small tip shows how to retry a blank report.",
+  "size": 9172,
+  "notes": "Open the notification bell to read admin messages. Show Device code privately to your admin to link your inbox.",
   "edition": "classmates",
-  "zip": "student-reports-29960889.zip",
-  "sha256": "f01025f7402be63058fff26c4e5620e86cc0a4279f66f13072bf76ed8185594c",
-  "sig": "78b12167c619e09bc6c9224a59074b002396861df4b30712ecb5dc840862221dbc32b830f34f7df12819899fb11b5561119b19b8dcda1e1ec6053bc82c841b01"
+  "zip": "student-reports-29960914.zip",
+  "sha256": "18f59cb72a48fe0dcf8b952b973bbfb4a79800233bb1e1f3a60a18acaa4135bd",
+  "sig": "9499e871b5a50799490bfd993e548568e503ecbff3563d738cfd697bc370035f90b653e13052af574d210bc8f7c88b8bd3a15564bd1f9da02990827f3048ed07"
 }
