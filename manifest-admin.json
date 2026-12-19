@@ -1,12 +1,12 @@
 {
-  "v": 29960914,
+  "v": 29960928,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 9751,
-  "notes": "Message a student by roll number. Verify their device code on first send.",
+  "size": 9522,
+  "notes": "Removed the AUMS retry note from Home, View Grades and View Marks. The Retry button remains available.",
   "edition": "personal",
-  "zip": "admin-reports-29960914.zip",
-  "sha256": "864ca5daf7e648b54ca2af66b8dc0e6b08db688769658d2c4a6b4033b3f378e9",
-  "sig": "8131e1864ec550a206a1a71b0b98f47c8a8a26ea40a6ecbc6ae4af0e807607782747d67a2fa169069871477d83e1bc3093892579b2a4cd0e79db8b773b038c09"
+  "zip": "admin-reports-29960928.zip",
+  "sha256": "2aba7e6c52bf40e091fc7bac6e6e3c95a663f3e62196c9b87b7fd76225dc069e",
+  "sig": "427494ed3a314c795454715103f4ade477a882dd50b1f7f934f4d77378ac8815b9e565e6a0232f286da94e0dcdaff548498b1c7b9b2315be12dde504df10cd03"
 }
