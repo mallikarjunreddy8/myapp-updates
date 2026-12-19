@@ -1,12 +1,12 @@
 {
-  "v": 29961642,
+  "v": 29961660,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 11888,
-  "notes": "Tap Backlogs to see pending subjects. A later AUMS pass clears the count while keeping the original grade sheet.",
+  "size": 14067,
+  "notes": "Search students by name or roll number. Updated installs page and full roll numbers for individual messages.",
   "edition": "personal",
-  "zip": "admin-reports-29961642.zip",
-  "sha256": "4f39427ab4826726e93411705c06dc39b83e09a3b30281992afb8e4f5d82f6ea",
-  "sig": "55d337db16ffd088dde471cdef9191daffb88b5a8cb810ad1ddca36e873be75271a61390df1b41493ea0ef9655557430f62da745af1b94d83be33f3a69124504"
+  "zip": "admin-reports-29961660.zip",
+  "sha256": "fafb02f0c9b9ce531e1cd65c76229555e5986bb415b0b4fcc433c194da550a37",
+  "sig": "56955de79fb86e6e9e94d48fd24a03bb40faa36ff55527997f8660f842946a2c91d6bdac6e18252748eef46ed8272cf6c3a529581cdad2903bd716c940033e0d"
 }
