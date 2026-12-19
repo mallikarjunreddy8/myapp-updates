@@ -1,12 +1,12 @@
 {
-  "v": 29960928,
+  "v": 29961367,
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "c1a27c6c657dd1d003538072ca56bd4bd13f00b144ada8270d7ca3ec3c9a5ec0",
-  "size": 8951,
-  "notes": "Removed the AUMS retry note from Home, View Grades and View Marks. The Retry button remains available.",
+  "size": 7428,
+  "notes": "Others > AUMS: View Grades and View Marks open directly in the original AUMS portal.",
   "edition": "classmates",
-  "zip": "student-reports-29960928.zip",
-  "sha256": "8eed1da4706789653b26f027d63bd87a4c12cac0c57d1bcaca7f058212b60878",
-  "sig": "562430dfb55cfe3b47701af2e32bd9f0bccaf88d8392a6f9817b96f794eacc9a8ae5a88a5f98be73571d52d6ed688136f0ea4c6fbb43b570aef5b682a61a0805"
+  "zip": "student-reports-29961367.zip",
+  "sha256": "64fb58e93c43d58f3619a9583d34a9f991f9a174036ba08f58a564f3d411a8de",
+  "sig": "659a3baee2fc370784d18a54c2a6cbd3129a80d13932e921351cfa9e736031938b5fc9a2d8451e0aa2547df8876ce57feff0fb83bca29f54952e8998cbd73f05"
 }
