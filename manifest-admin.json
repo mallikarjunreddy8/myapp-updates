@@ -1,12 +1,12 @@
 {
-  "v": 29961660,
+  "v": 29961664,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 14067,
-  "notes": "Search students by name or roll number. Updated installs page and full roll numbers for individual messages.",
+  "size": 13778,
+  "notes": "Type a name or roll number, select the student and send. No device code field in Admin.",
   "edition": "personal",
-  "zip": "admin-reports-29961660.zip",
-  "sha256": "fafb02f0c9b9ce531e1cd65c76229555e5986bb415b0b4fcc433c194da550a37",
-  "sig": "56955de79fb86e6e9e94d48fd24a03bb40faa36ff55527997f8660f842946a2c91d6bdac6e18252748eef46ed8272cf6c3a529581cdad2903bd716c940033e0d"
+  "zip": "admin-reports-29961664.zip",
+  "sha256": "8cd829a2e9e87c7695a34d09b9c8db914b62d03e09cb7b4ccf04efb345804703",
+  "sig": "e8e2c47a7e4bfe0cb09b8371109fb55cce4c840044aee4dc81ed9f82b91bccdfb6bce67868e15cb2b598aec4bae4922bc634f3079648bf122712cecbb1f4b807"
 }
