@@ -1,12 +1,12 @@
 {
-  "v": 29961370,
+  "v": 29961385,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 9522,
-  "notes": "Restores the in-app AUMS grade and mark tables from build 29960928. No retry note on Home.",
+  "size": 10325,
+  "notes": "Full portal opens the selected AUMS report. Recent verified reports preview while refreshing. Others > myAmrita now includes Marks.",
   "edition": "personal",
-  "zip": "admin-reports-29961370.zip",
-  "sha256": "63e404a3477b0dfd8e9665ab7aaac31930b30be8734bf83eb010caa4ed3667d6",
-  "sig": "b4c27711adc8b879bf7bdc7aee29ac745aec8eee5c315dd0781fa13a5ddf4dd7bc5a8bf7e09dd569b4b01c1243d33f3a5851d417070d2d8408b25ba4666a680f"
+  "zip": "admin-reports-29961385.zip",
+  "sha256": "9d3abf447621aba8c3c5129c47bfba90d590a0711dd729c0178390ae203a6903",
+  "sig": "9fc1dcb2f0d3677e045e24c670a4e226abe6815a5c1a2d1f5c485254f7cbcab19eed43fdc337e74df5c0793f0c316c014cf6cba90b33427279ad767f0c926e00"
 }
