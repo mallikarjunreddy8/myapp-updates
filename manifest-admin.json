@@ -1,12 +1,12 @@
 {
-  "v": 29961394,
+  "v": 29961642,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 10745,
-  "notes": "View Grades now shows unpublished results in a larger box with bold text.",
+  "size": 11888,
+  "notes": "Tap Backlogs to see pending subjects. A later AUMS pass clears the count while keeping the original grade sheet.",
   "edition": "personal",
-  "zip": "admin-reports-29961394.zip",
-  "sha256": "02c894a8f54536acd0f59d00fe4dd5b814210a37612335dab79e193f623220c4",
-  "sig": "8ae1917e9d166035b1f906e5e0174dfa2a222ccf066efddc4b082021ab9fe68f99b88fb1ffbcc5ce6b18fb451d5101f45f69f7ab240739f14179a78bf144bc06"
+  "zip": "admin-reports-29961642.zip",
+  "sha256": "4f39427ab4826726e93411705c06dc39b83e09a3b30281992afb8e4f5d82f6ea",
+  "sig": "55d337db16ffd088dde471cdef9191daffb88b5a8cb810ad1ddca36e873be75271a61390df1b41493ea0ef9655557430f62da745af1b94d83be33f3a69124504"
 }
