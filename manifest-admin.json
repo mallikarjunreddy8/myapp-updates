@@ -1,12 +1,12 @@
 {
-  "v": 29961672,
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/434eef0f56939eb15445b1eb0441ce3d1807815a/My-App.apk",
   "apkSha256": "c84faa8c7367a14583a806649022cb35b3941db6f4a91d10f5b617af28888f88",
-  "size": 13866,
-  "notes": "App notices appear under Notifications \u2192 All. Only Admin can post. Use for non-private app information only.",
-  "edition": "personal",
-  "zip": "admin-reports-29961672.zip",
-  "sha256": "f4ec808992cb1a977b07a7d48823407f78f19f9373576d2b85e51f866ea30e88",
-  "sig": "0ed692c816f6a48fade2bd5840d65d4355568d89a11147bba5da84b768b9d0dd8f56ec6273f2e55bb5e03a270d702a19de54cfc719629ebaec0dbcdc877b110f"
+  "v": 29962301,
+  "zip": "admin-29962301.zip",
+  "sha256": "42a0b25943e23833703a9c8a996985458884b96f3ab9829c866c21e19584204a",
+  "sig": "f9a1d5a6498e519581f5f29f15476fe59904796c4585643e315138a630e4402e232d8a5c0df57404216d311a2b078425795194c9f4264685eee3a3c6cbe2de01",
+  "size": 835978,
+  "notes": "Faster, more reliable sync: AUMS no longer gets stuck on syncing, retries by itself, and opens reports directly. myAmrita syncs faster.",
+  "edition": "personal"
 }
