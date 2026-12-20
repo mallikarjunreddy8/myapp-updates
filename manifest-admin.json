@@ -1,12 +1,12 @@
 {
   "minApk": 29960394,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/42acb967b816550ef845dbc17efe5a5a3c6574ad/My-App.apk",
-  "apkSha256": "8b3e1933a91bc6e779f23684976b35b3ea4aabcd31a259e087f9b87cba902eaf",
-  "v": 29962312,
-  "zip": "admin-29962312.zip",
-  "sha256": "5f3440d7ce3939ed80386a298eb303e8ec2dc1110e9c6c5b7bfcdb340a677aa7",
-  "sig": "eb6c32fbcf6c9d2a9be3dea338adb8acec304653504bde0546bf1904b5da58bf87435c5a645a5207ada89ed0b0870436d915bdbe259846fdd88bb5da61587300",
-  "size": 835978,
-  "notes": "Faster, more reliable sync: AUMS no longer gets stuck on syncing, retries by itself, and opens reports directly. myAmrita syncs faster.",
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/48f461acbab2883276507287883ff868ac1b90c8/My-App.apk",
+  "apkSha256": "acaa09153dfea808ea249a1bb3be8e90607e7b11e1c4ebeef71f7f9c36ccdbed",
+  "v": 29962320,
+  "zip": "admin-29962320.zip",
+  "sha256": "5a753c72c8388a42b936daadf3d2903764ad95f510b1d9d95d8b27c177ef3d89",
+  "sig": "38f745c7479ac6c5aaf0735000b3eeb0a1e2cfe2b115b4256c6399c5ae10ea47c7d0c654511b4a60706a708353fcdb1229012a0ef1d6fd97d3d00fd8daa83808",
+  "size": 838742,
+  "notes": "App notifications now check during scheduled background sync on Android 3.0.29. Includes the version label correction.",
   "edition": "personal"
 }
