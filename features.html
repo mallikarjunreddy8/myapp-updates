@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Download Students Portal for Android. Check Amrita Bengaluru attendance, marks, grades, class notices and timetables.">
+<title>Students Portal · All features</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a phone-app launch page — big promise up top, then one screen per feature beside a real screenshot, privacy, install dropdowns, download. */
+:root {
+  --bg: #F4F5FB; --card: #FFFFFF; --ink: #12152B; --muted: #5A6080; --line: #E0E3F0;
+  --accent: #2C49D6; --accent-ink: #FFFFFF; --teal: #0E9F9A; --good: #15803D; --warn: #B45309; --bad: #C81E1E;
+  --frame: #1A1F36; --glow: rgba(44, 73, 214, .16);
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B0E1A; --card: #151A2E; --ink: #EEF0F8; --muted: #A3AAC4; --line: #262C45;
+  --accent: #8C9EFF; --accent-ink: #0B0E1A; --teal: #5EEAD4; --good: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --frame: #000000; --glow: rgba(140, 158, 255, .18); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0B0E1A; --card: #151A2E; --ink: #EEF0F8; --muted: #A3AAC4; --line: #262C45;
+  --accent: #8C9EFF; --accent-ink: #0B0E1A; --teal: #5EEAD4; --good: #4ADE80; --warn: #FBBF24; --bad: #F87171;
+  --frame: #000000; --glow: rgba(140, 158, 255, .18); color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--body); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); font-weight: 800; letter-spacing: -.02em }
+h2 { font-size: clamp(1.5rem, 3.6vw, 2.2rem); font-weight: 700; letter-spacing: -.01em }
+h3 { font-size: 1.15rem; font-weight: 700 }
+p { margin: 0 }
+a { color: var(--accent) }
+.eyebrow { font: 600 .78rem/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--teal) }
+.muted { color: var(--muted) }
+
+/* hero */
+.hero { padding-block: 48px 40px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center }
+.hero-copy { display: grid; gap: 18px; min-width: 0 }
+.hero-copy .lead { font-size: 1.12rem; color: var(--muted); max-width: 34rem }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; font: 600 1rem var(--body); text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--card); cursor: pointer }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); box-shadow: 0 10px 30px var(--glow) }
+.btn:focus-visible, summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px }
+.chip { font-size: .85rem; padding: 6px 12px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--muted); white-space: nowrap }
+.chip b { color: var(--ink); font-weight: 600 }
+.phones { position: relative; display: flex; justify-content: center; min-height: 420px }
+.phone { width: 240px; max-width: 100%; border-radius: 30px; border: 8px solid var(--frame); background: var(--frame); overflow: hidden; box-shadow: 0 24px 60px var(--glow), 0 2px 8px rgba(0,0,0,.18) }
+.phone img { display: block; width: 100% }
+.phones .phone.back { position: absolute; transform: translate(-70px, 30px) rotate(-7deg); opacity: .95 }
+.phones .phone.front { position: relative; transform: translate(60px, 0) rotate(4deg) }
+
+/* features */
+section.block { padding-block: 56px; border-top: 1px solid var(--line) }
+.block-head { display: grid; gap: 10px; max-width: 40rem; margin-bottom: 36px }
+.feature { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: center; padding-block: 28px }
+.feature.flip { grid-template-columns: 1fr 260px }
+.feature.flip .shot { order: 2 }
+.feature .text { display: grid; gap: 12px; min-width: 0; max-width: 34rem }
+.feature ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; color: var(--muted) }
+.feature ul b { color: var(--ink); font-weight: 600 }
+.tag { justify-self: start; font: 600 .75rem/1 var(--body); padding: 6px 10px; border-radius: 8px; background: var(--glow); color: var(--accent) }
+.shot { display: flex; justify-content: center }
+.shot .phone { width: 250px }
+.mini-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-top: 12px }
+.mini { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 8px; align-content: start }
+.mini .ic { font-size: 1.4rem }
+
+/* privacy */
+.privacy { background: var(--card); border: 2px solid var(--teal); border-radius: 22px; padding: 28px; display: grid; gap: 18px }
+.trust { font: 700 1.15rem/1.4 var(--display); color: var(--good) }
+.privacy .big { font: 700 clamp(1.25rem, 3vw, 1.6rem)/1.3 var(--display) }
+.priv-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px }
+.priv-item { display: grid; gap: 4px; padding: 14px 16px; border-radius: 14px; background: var(--bg) }
+.priv-item b { font-weight: 600 }
+.priv-item span { color: var(--muted); font-size: .95rem }
+
+/* install dropdowns */
+details { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden }
+details + details { margin-top: 12px }
+summary { list-style: none; cursor: pointer; padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 600 1.05rem var(--display) }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "▾"; color: var(--accent); transition: transform .2s }
+details[open] summary::after { transform: rotate(180deg) }
+.d-body { padding: 0 20px 20px; display: grid; gap: 14px; color: var(--muted) }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 12px }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start }
+.steps li::before { content: counter(s); width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font: 700 .95rem var(--display) }
+.steps b { color: var(--ink); font-weight: 600 }
+
+/* download */
+.download { text-align: center; display: grid; gap: 16px; justify-items: center; padding-block: 64px }
+.linkbox { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; align-items: center; max-width: 100% }
+.linkbox code { font: .82rem/1.4 ui-monospace, Consolas, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; word-break: break-all; max-width: 100%; user-select: all }
+footer { border-top: 1px solid var(--line); padding-block: 26px; text-align: center; color: var(--muted); font-size: .9rem }
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; padding-top: 32px }
+  .phones { min-height: 380px }
+  .phones .phone { width: 200px }
+  .phones .phone.back { transform: translate(-58px, 26px) rotate(-7deg) }
+  .phones .phone.front { transform: translate(52px, 0) rotate(4deg) }
+  .feature, .feature.flip { grid-template-columns: 1fr; gap: 20px }
+  .feature.flip .shot { order: 0 }
+  .shot .phone { width: 230px }
+}
+@media (prefers-reduced-motion: reduce) { summary::after { transition: none } }
+
+.fhead{padding-block:40px 24px;display:grid;gap:14px}.back{font-weight:600;text-decoration:none}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.toc a{font-size:.9rem;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.cta{padding-block:40px 64px;text-align:center}
+@media (max-width:720px){.feature,.feature.flip{grid-template-columns:1fr}.feature.flip .shot{order:0}}
+</style></head>
+<body>
+<main class="wrap">
+  <header class="fhead">
+    <a href="./" class="back">← Students Portal</a>
+    <span class="eyebrow">Every feature, explained</span>
+    <h1>What Students Portal does</h1>
+    <p class="lead muted">A free Android app for Amrita Bengaluru B.Tech students. It reads <b>your own</b> myAmrita and AUMS, keeps a copy on your phone, and tells you when something changes. Screenshots show a made-up student.</p>
+    <nav class="toc" aria-label="Features">
+      <a href="#home">Home</a><a href="#sync">Sync</a><a href="#bg">Background checks</a><a href="#today">Today</a><a href="#att">Attendance</a><a href="#marks">Marks</a><a href="#grades">Grades &amp; CGPA</a><a href="#gp">Gate pass</a><a href="#exams">Calendar &amp; exams</a><a href="#notices">Notices</a><a href="#portals">AUMS &amp; myAmrita</a><a href="#more">More</a><a href="#privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="feature" id="home"><div class="shot"><div class="phone"><img src="shots/home.jpg" alt="Home screen with profile card and feature tiles" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Home</span><h2>Everything one tap away</h2>
+      <p class="muted">The Home screen shows your name, roll number, programme and section, then a tile for each part of the app.</p>
+      <ul><li><b>Tiles:</b> Today, Gate pass, Percentage, Class Attendance, Marks, Grades &amp; CGPA, Calendar, Exams, Updates and Others.</li>
+      <li><b>Customize:</b> reorder, rename or hide tiles to suit you.</li>
+      <li><b>Sync button</b> (top right) refreshes myAmrita and AUMS together. The <b>bell</b> opens notices and alerts.</li>
+      <li>If marks haven't been updated for a while, Home shows a small banner with a <b>Sync now</b> button.</li></ul></div></section>
+
+  <section class="feature flip" id="sync"><div class="shot"><div class="phone"><img src="shots/others.jpg" alt="Others screen with myAmrita, AUMS and My Drive" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Sync</span><h2>Both portals in one tap</h2>
+      <ul><li>Reads attendance, absences, marks, gate passes and the leave list from <b>myAmrita</b>, and grades, CGPA and internal marks from <b>AUMS</b>.</li>
+      <li>Both are read at the same time, usually in 15–25 seconds.</li>
+      <li>If a portal is slow or fails, the app <b>retries once by itself</b>, like tapping Sync again.</li>
+      <li><b>Signs you back in:</b> if myAmrita or AUMS signs you out, the app signs in again on its own. Saved marks are never deleted when a sync fails.</li>
+      <li>Everything is saved on the phone, so the app opens instantly and works offline.</li></ul></div></section>
+
+  <section class="block" id="bg"><div class="block-head"><span class="eyebrow">Background checks</span><h2>Notified when something changes, even with the app closed</h2></div>
+    <div class="mini-grid">
+      <div class="mini"><h3>You choose how often</h3><p class="muted">Every 15 min, 30 min or 1 hour (recommended), or a custom time, in Settings → Background sync.</p></div>
+      <div class="mini"><h3>Battery shown up front</h3><p class="muted">Hourly checks use about 0.5–0.7% of a 5000 mAh battery a day. The screen shows the estimate for each choice.</p></div>
+      <div class="mini"><h3>Night pause</h3><p class="muted">Optionally no checks from 12 AM to 6 AM. Checks also pause on Battery Saver or at 20% battery, if you want.</p></div>
+      <div class="mini"><h3>Only real changes</h3><p class="muted">You get a notification only when marks, grades, results or attendance change. No change, no notification.</p></div>
+      <div class="mini"><h3>Phone setup</h3><p class="muted">Allow notifications and unrestricted battery when the app asks. On Xiaomi, Vivo, Oppo and similar phones, also turn on Autostart.</p></div>
+      <div class="mini"><h3>Last check shown</h3><p class="muted">Settings shows when the last background check ran and whether myAmrita and AUMS both worked.</p></div>
+    </div></section>
+
+  <section class="feature" id="today"><div class="shot"><div class="phone"><img src="shots/today.jpg" alt="Today screen" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Today</span><h2>Should I go to this class?</h2>
+      <ul><li>Current and next class, with room and time, from your timetable.</li>
+      <li>For each class: your attendance <b>now</b>, <b>if present</b> and <b>if you bunk</b>, with a Safe to bunk / Don't bunk hint.</li>
+      <li>Holidays and events from the academic calendar, and your next class day when today is off.</li>
+      <li><b>Class reminders</b> a few minutes before each class (alarm or notification, your choice), and a <b>home-screen widget</b>.</li></ul></div></section>
+
+  <section class="feature flip" id="att"><div class="shot"><div class="phone"><img src="shots/attendance.jpg" alt="Attendance by subject" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Attendance</span><h2>Exactly how many classes you can skip</h2>
+      <ul><li><b>Percentage</b>: a ring per subject, present/absent counts, duty leave and medical leave.</li>
+      <li><b>Can skip N</b> or <b>attend N more</b> to stay above 75%, calculated for each subject.</li>
+      <li>Subjects below 75% are flagged at the top. Medical leaves left are counted for you.</li>
+      <li><b>Class Attendance</b> shows each day period by period, and you're notified when you're marked absent.</li></ul></div></section>
+
+  <section class="feature" id="marks"><div class="shot"><div class="phone"><img src="shots/marks.jpg" alt="Internal marks by subject" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Marks</span><h2>This semester's internals, and what's left to pass</h2>
+      <ul><li>Every assessment (quizzes, assignments, mid-terms, labs) per subject, from myAmrita and AUMS.</li>
+      <li>Your internal total and <b>how many marks you still need</b> to pass.</li>
+      <li>Set how an assessment converts (for example 20 → 10) once, and the totals follow.</li>
+      <li>Older semesters are kept, and new marks trigger a notification.</li></ul></div></section>
+
+  <section class="feature flip" id="grades"><div class="shot"><div class="phone"><img src="shots/grades.jpg" alt="Grades and CGPA" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Grades &amp; CGPA</span><h2>Your CGPA, straight from AUMS</h2>
+      <ul><li>Official <b>CGPA</b> and each semester's <b>SGPA</b>, with the grade sheet per semester.</li>
+      <li>Weakest internal right now, and backlogs (F grades) at a glance.</li>
+      <li><b>Calculator:</b> try expected grades and see your new CGPA.</li>
+      <li>You're notified as soon as <b>semester results are published</b>.</li></ul></div></section>
+
+  <section class="feature" id="gp"><div class="shot"><div class="phone"><img src="shots/gatepass.jpg" alt="Gate pass request" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Gate pass</span><h2>Apply and track hostel passes</h2>
+      <ul><li>Apply for an out pass or home pass with dates, times and reason.</li>
+      <li>See active and pending passes, and the history of past passes.</li>
+      <li>Notified when a pass is approved or rejected.</li></ul></div></section>
+
+  <section class="feature flip" id="exams"><div class="shot"><div class="phone"><img src="shots/exams.jpg" alt="Exam countdown" loading="lazy"></div></div>
+    <div class="text"><span class="tag">Calendar &amp; exams</span><h2>Never miss an exam date</h2>
+      <ul><li>End-semester exams for your branch and semester, with date, session and countdown.</li>
+      <li>The academic calendar: holidays, events and deadlines, shown on Today too.</li>
+      <li>Mark exams and project submissions as done once they're over.</li></ul></div></section>
+
+  <section class="block" id="notices"><div class="block-head"><span class="eyebrow">Notices</span><h2>Class notices in seconds</h2>
+    <p class="muted">Notices from your class admin arrive within seconds as a phone notification, even when the app is closed (with the latest app installed). Otherwise they arrive at the next background check.</p></div>
+    <div class="mini-grid">
+      <div class="mini"><h3>The bell</h3><p class="muted">All notices and academic alerts (new marks, absences, results, gate passes) in one list.</p></div>
+      <div class="mini"><h3>Mark as read</h3><p class="muted">Marking a notice as read also clears it from the notification shade.</p></div>
+      <div class="mini"><h3>Delete on this phone</h3><p class="muted">Delete one notice or clear them all. This only affects your phone.</p></div>
+      <div class="mini"><h3>Lock screen</h3><p class="muted">Choose whether notification details show on the lock screen.</p></div>
+    </div></section>
+
+  <section class="block" id="portals"><div class="block-head"><span class="eyebrow">AUMS &amp; myAmrita</span><h2>Open the full portals inside the app</h2>
+    <p class="muted">From <b>Others</b>, open the full AUMS and myAmrita websites inside the app, already signed in, for anything the app doesn't show itself, such as registration, fee details or forms. My Drive opens your study files.</p></div></section>
+
+  <section class="block" id="more"><div class="block-head"><span class="eyebrow">More</span><h2>Small things that help</h2></div>
+    <div class="mini-grid">
+      <div class="mini"><h3>App lock</h3><p class="muted">Lock the app with your phone's fingerprint, face or PIN.</p></div>
+      <div class="mini"><h3>Home-screen widget</h3><p class="muted">Today's classes on your home screen.</p></div>
+      <div class="mini"><h3>In-app updates</h3><p class="muted">Signed updates download inside the app and keep all your data. A new installer is needed only for Android-side changes.</p></div>
+      <div class="mini"><h3>College Wi-Fi</h3><p class="muted">Works on campus Wi-Fi and mobile data.</p></div>
+      <div class="mini"><h3>Private diagnostics</h3><p class="muted">Sync times and errors are kept on your phone only (Settings → Privacy), and you can clear them.</p></div>
+    </div></section>
+
+  <section class="block" id="privacy"><div class="privacy">
+    <span class="eyebrow">Your privacy</span>
+    <p class="big">Your marks and password stay on your phone.</p>
+    <div class="priv-list">
+      <div class="priv-item"><b>Your own sign-in</b><span>The app reads your portals with your sign-in, on your phone. No one else's server sees your marks.</span></div>
+      <div class="priv-item"><b>Stored on the phone</b><span>Sync data and diagnostics stay on the device. Diagnostics remove names, rolls and addresses.</span></div>
+      <div class="priv-item"><b>Signed updates</b><span>The app installs only updates signed by the developer.</span></div>
+      <div class="priv-item"><b>Notices without content</b><span>Instant notices only wake the app; the text is fetched by your phone for your verified roll number.</span></div>
+    </div></div></section>
+
+  <p class="cta"><a class="btn primary" href="./">⬇ Download Students Portal</a></p>
+</main>
+</body></html>
