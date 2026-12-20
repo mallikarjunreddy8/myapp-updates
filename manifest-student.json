@@ -2,11 +2,11 @@
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "dccdf99dfa72975ba37c53676d157f9a4447baa4db260fb1d8ff9b56cde2db67",
-  "v": 29962321,
-  "zip": "student-29962321.zip",
-  "sha256": "61f5d0b31c6b1a64aac8b3c00f36531747ef4346250f877d09deaac7ee1dce71",
-  "sig": "f4715641128df1a4430aa832200604650e0cdd8fa6e3dca52263b3ff5b8421f2b70c8c19fc34c33a859a83fad02997869312797547bd46fe105d1869ae121a0d",
-  "size": 822433,
-  "notes": "Updates and Others swapped on Home. Faster portal sync and scheduled app notices. Closed-app checks require app 3.0.29. On Xiaomi, enable Autostart in Settings - Background sync - Phone setup.",
+  "v": 29962326,
+  "zip": "student-29962326.zip",
+  "sha256": "9f80209d67bf7abecc5b844819ad5f0d6329df41cc71f81e761000d769c5d8e9",
+  "sig": "537baccaa5fb5def1d6a759e596e1a6bfd4df7d46052699e124d2b7bf6dc56c2d09e5f7fb1b5df0ea3be5bc5848f307cbc8909688991d5c232fccc1b81017d03",
+  "size": 822686,
+  "notes": "Background sync is now visible in Settings on older Android apps. Open it for the one-time upgrade to enable closed-app checks.",
   "edition": "classmates"
 }
