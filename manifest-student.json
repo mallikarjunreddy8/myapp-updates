@@ -2,11 +2,11 @@
   "minApk": 29962393,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29962641,
-  "zip": "student-29962641.zip",
-  "sha256": "e4acc0da0a5b07335807687c97d194b8c3e765749c3052e7d48ff9d22ca3b671",
-  "sig": "875b39e1de7a4e99d1f87def0f2c3e6791490b4b25acc144a132dc8be49aa67e16bf3b09ebc2d471fd189255e1e6cbb63428ae982d95ecc268d4edf4b35de10b",
-  "size": 829430,
-  "notes": "App notices have moved to Others > Mailbox. The bell keeps academic alerts. Tap a phone notice to open Mailbox.",
+  "v": 29962651,
+  "zip": "student-29962651.zip",
+  "sha256": "32a3873b8b6cef3c4a328397bbc1cfd6fdc5e57a27b5bc87304099e96456e046",
+  "sig": "e01ea696518df185f2374656edde77bcf50829af5fed659d3d7923f3fbe4fcab1df8f002732c9c4f8a6d4750b63568d4ea18ceac3d9500a2d8db5a48ece30605",
+  "size": 829638,
+  "notes": "Open Mailbox beside the bell or in Others. Delete one message or clear visible messages on this device only.",
   "edition": "classmates"
 }

@@ -2,11 +2,11 @@
   "minApk": 29962392,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
   "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
-  "v": 29962641,
-  "zip": "admin-29962641.zip",
-  "sha256": "67d559020e328fca934392718847cfa9099ada0e11e19237863c929ecf05e7ef",
-  "sig": "1050a833016a5842c29edd50afd39197a848a75b63ca2b210d760aa408acd545906ed67137ba8492fd22b40b340e044d78e611a1870850004ee0a4c44f346f04",
-  "size": 845974,
-  "notes": "App notices have moved to Others > Mailbox. The bell keeps academic alerts. Tap a phone notice to open Mailbox.",
+  "v": 29962651,
+  "zip": "admin-29962651.zip",
+  "sha256": "2c2580ffb6e897b0233d90a99db849f6e42b4cdf958d106ae5197170bfc6ea74",
+  "sig": "2bc7f5c0cccfff1c2398bb4594a588555e14238a737d143209b6978aa5e2e1d02cc97ed99337d38d55a9274525de413d74ea9076b4685fe88a50fb6d7fa5150b",
+  "size": 846908,
+  "notes": "Open Mailbox beside the bell or in Others. Delete one message or clear visible messages on this device only.",
   "edition": "personal"
 }
