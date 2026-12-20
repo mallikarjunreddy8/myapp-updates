@@ -1,12 +1,12 @@
 {
   "minApk": 29960394,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/48f461acbab2883276507287883ff868ac1b90c8/My-App.apk",
-  "apkSha256": "acaa09153dfea808ea249a1bb3be8e90607e7b11e1c4ebeef71f7f9c36ccdbed",
-  "v": 29962320,
-  "zip": "admin-29962320.zip",
-  "sha256": "5a753c72c8388a42b936daadf3d2903764ad95f510b1d9d95d8b27c177ef3d89",
-  "sig": "38f745c7479ac6c5aaf0735000b3eeb0a1e2cfe2b115b4256c6399c5ae10ea47c7d0c654511b4a60706a708353fcdb1229012a0ef1d6fd97d3d00fd8daa83808",
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/a4a9db54087271b138e39abae5e98544fb1c0478/My-App.apk",
+  "apkSha256": "b612638cb33844302b8081571db33a374f91820fe7374c9dc5c4f28916c40a56",
+  "v": 29962321,
+  "zip": "admin-29962321.zip",
+  "sha256": "5c73924a189822ec4d79a626289bb9c8a71fca38f83f89044e9779fb58f9fd04",
+  "sig": "c0e2587c0b45b85a873e801dba7f3c4485ee5f9371276263bbfeb277ddf7882dfc93c7028b67c2736214d1e4bb932c5e8a514d931b3a8d8b7031dc6f2cf0b908",
   "size": 838742,
-  "notes": "App notifications now check during scheduled background sync on Android 3.0.29. Includes the version label correction.",
+  "notes": "Updates and Others swapped on Home. Faster portal sync and scheduled app notices. Closed-app checks require app 3.0.29. On Xiaomi, enable Autostart in Settings - Background sync - Phone setup.",
   "edition": "personal"
 }
