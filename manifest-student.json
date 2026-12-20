@@ -1,12 +1,12 @@
 {
-  "minApk": 29962318,
+  "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "dccdf99dfa72975ba37c53676d157f9a4447baa4db260fb1d8ff9b56cde2db67",
-  "v": 29962332,
-  "zip": "student-29962332.zip",
-  "sha256": "8de14d4f7d048312a38cc2d1a1d9e7c6ccfe05e8a5008d3ceaca2022dddb4948",
-  "sig": "494767c17186686a31bd47e985e3c10f0a42c29b30465134ab79d07cb0e0a7120be07e081fe7b493e1cdb75d8f085c938706f103a5513bc06be669de518da807",
-  "size": 822686,
-  "notes": "Students Portal 3.0.29 enables scheduled background checks. If Android prompts, choose Update to keep your data.",
+  "v": 29962336,
+  "zip": "student-29962336.zip",
+  "sha256": "11fafedead8011e82a2d1a011e5e3f2bc50b9d1cb80ce902b93c95e2820f89a0",
+  "sig": "45301e81015930427f590d86edf918a8972f3a646ab0807a3ec24cd0a9cbc605d40c1cfddede6a068fa7a99ee70708a976ad4560f95769de4d54aec7be2abc01",
+  "size": 822799,
+  "notes": "The Android upgrade button now says Install update. After restarting, open Updates to get Students Portal 3.0.29.",
   "edition": "classmates"
 }
