@@ -2,11 +2,11 @@
   "minApk": 29962393,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29962420,
-  "zip": "student-29962420.zip",
-  "sha256": "789bbe2d02ff9519b84771c93e432f063960ebf213b4075b989838849f6c5fd3",
-  "sig": "8201bddde04dca5a1e761df2c6baeea1acd987ee7429aa0fb8235167f0d3f1bf8f80de422cadb9942846ae9958234c5b581340f6973c19925e377fbb1c33650e",
-  "size": 828213,
-  "notes": "Install the signed Android update for Firebase push support. Scheduled notification checks remain available.",
+  "v": 29962430,
+  "zip": "student-29962430.zip",
+  "sha256": "142e4c6f7e6d97f28c0d52dc1e2736c3aeb3a8df095d11951a64741c29c9d340",
+  "sig": "72b3a4bc1f74fdf2e6170e2f037d1392d4d10851ae376eee1f448a9c2f715ebb5f28b8473faf262ffb91cc36c3eb87f72709c5a9a58f1b42d6f84db0f8d0b308",
+  "size": 828417,
+  "notes": "Fixes the false 'Background checks may be blocked' warning; instant notices now reach phones the admin hasn't linked",
   "edition": "classmates"
 }

@@ -2,11 +2,11 @@
   "minApk": 29962392,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
   "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
-  "v": 29962420,
-  "zip": "admin-29962420.zip",
-  "sha256": "1499fd875873072941eb767865a04a3f50a1fa7cefd6c01e82f22b618f6ed7c9",
-  "sig": "fc400302f1e57ee30f97a39625aef63152c3f29454e0f66308d3b5c6d4f77172d643bf4d8c13c165adcfb348010f6c1d84590b532783cb4c483733df1834160b",
-  "size": 845576,
-  "notes": "Install the signed Android update for Firebase push support. Scheduled notification checks remain available.",
+  "v": 29962430,
+  "zip": "admin-29962430.zip",
+  "sha256": "a2ab95ad3454c8da7f4420e907886955c7fd98e8f2be4a2d8aa8f5222fe9e7d2",
+  "sig": "92c6e14b863d1afcdce077de182de065cedc79e6e7d9843193a58cad3919b96c1c5e076bb831711124a802620f149b935811f7c2444b89c406091002783f5c09",
+  "size": 845778,
+  "notes": "Fixes the false 'Background checks may be blocked' warning; instant notices now reach phones the admin hasn't linked",
   "edition": "personal"
 }
