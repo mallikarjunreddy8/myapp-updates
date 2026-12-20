@@ -2,11 +2,11 @@
   "minApk": 29962392,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
   "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
-  "v": 29962440,
-  "zip": "admin-29962440.zip",
-  "sha256": "855e05cd79534ced126d844ddcee59facfdfe8ba3ef389e771637f7dd8c80fce",
-  "sig": "981f7822673fb86e377d5393ebfc26a53d505a26768d2ff40a7168943ab2f62b46388a5cf65be990e25daaa4fdba6037d55e51ff99b678f814f0c96115710d00",
-  "size": 845819,
-  "notes": "Admin notices now show as phone notifications even when the app is open; student inbox",
+  "v": 29962641,
+  "zip": "admin-29962641.zip",
+  "sha256": "67d559020e328fca934392718847cfa9099ada0e11e19237863c929ecf05e7ef",
+  "sig": "1050a833016a5842c29edd50afd39197a848a75b63ca2b210d760aa408acd545906ed67137ba8492fd22b40b340e044d78e611a1870850004ee0a4c44f346f04",
+  "size": 845974,
+  "notes": "App notices have moved to Others > Mailbox. The bell keeps academic alerts. Tap a phone notice to open Mailbox.",
   "edition": "personal"
 }
