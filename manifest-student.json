@@ -2,11 +2,11 @@
   "minApk": 29962393,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29962673,
-  "zip": "releases/student-29962673.zip",
-  "sha256": "06df280777c7a8b1f330d4980f1bcd2a93bf5938ba4a573786acdd737e8c5eac",
-  "sig": "71309fad4793b5efefffcbfb90dcfc1a5d6d29bc792089fea40d251ce66869f4c60e17c07805e32f3260b6bf25e64717daab296ec2ac5c20e01f76b5d1d77800",
-  "size": 829750,
-  "notes": "The Sync icon spins only while myAmrita or AUMS is syncing. It stops when both finish, including after automatic sync or an error.",
+  "v": 29963003,
+  "zip": "releases/student-29963003.zip",
+  "sha256": "6ec354e98bfd3ab3db624c7c0756a487946122d4e9fba6679b855e4ac422effd",
+  "sig": "571bff9bb919112cfeffc8828e9df5ba6641cc324845d94982e871cab2a649bfb10b5e3dbded580c2ad247e6b52bf56ddd6d5f660616a2272a9b9b940f94690b",
+  "size": 830502,
+  "notes": "Optional Star on GitHub invitation after a successful sync. You can also find the link in Settings > About.",
   "edition": "classmates"
 }
