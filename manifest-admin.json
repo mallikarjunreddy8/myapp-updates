@@ -2,11 +2,11 @@
   "minApk": 29962392,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
   "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
-  "v": 29962660,
-  "zip": "releases/admin-29962660.zip",
-  "sha256": "a23989621969b62d91a99c12f1e80f09b570ac6a980ca5020fe7f63bc0e1ac22",
-  "sig": "d48e5348b20818bbf485dd07cc6942a394b0a155b1984e174565760ba285b9bbccac5fb340fee01a61bd2bf2457664a7631d8531517bae064065eaed503b3903",
-  "size": 846807,
-  "notes": "App notices are back in the bell. Delete one message or clear messages on this device. Removed the separate mailbox.",
+  "v": 29962673,
+  "zip": "releases/admin-29962673.zip",
+  "sha256": "bcc6bdf42f5c598379798b37ae6d457ab9791594baf4533592a92e82aac4c14d",
+  "sig": "00af424a319df3ae7fc5cfd04354eba89ed15f8dbb848f9a4299e677f30d9207b8f24ba472279990cb265517650d56d575434bc9fe4f2826cef45ee953f03009",
+  "size": 847035,
+  "notes": "The Sync icon spins only while myAmrita or AUMS is syncing. It stops when both finish, including after automatic sync or an error.",
   "edition": "personal"
 }
