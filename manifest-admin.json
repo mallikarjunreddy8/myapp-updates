@@ -1,12 +1,12 @@
 {
   "minApk": 29960394,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/a4a9db54087271b138e39abae5e98544fb1c0478/My-App.apk",
-  "apkSha256": "b612638cb33844302b8081571db33a374f91820fe7374c9dc5c4f28916c40a56",
-  "v": 29962321,
-  "zip": "admin-29962321.zip",
-  "sha256": "5c73924a189822ec4d79a626289bb9c8a71fca38f83f89044e9779fb58f9fd04",
-  "sig": "c0e2587c0b45b85a873e801dba7f3c4485ee5f9371276263bbfeb277ddf7882dfc93c7028b67c2736214d1e4bb932c5e8a514d931b3a8d8b7031dc6f2cf0b908",
-  "size": 838742,
-  "notes": "Updates and Others swapped on Home. Faster portal sync and scheduled app notices. Closed-app checks require app 3.0.29. On Xiaomi, enable Autostart in Settings - Background sync - Phone setup.",
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/5f4c76f44475a8964b0779c653ac75d734fb2d99/My-App.apk",
+  "apkSha256": "60eaa1bec6d994a0ce50d4e92c2855b57b7e7af14cb1ec18b0c0ad207601873f",
+  "v": 29962346,
+  "zip": "admin-29962346.zip",
+  "sha256": "97edab0e604369652741f072f491866becba6aa9a5aae1a763f6962816c2fcc0",
+  "sig": "063f970ba073693712b92c0ca2476a77fc3e8d007f80be6602663d09934499097693f3b23fd51bb226716fe90edb56a6ee97c5b4c4e4b76b4e131b825cbe3e0f",
+  "size": 838640,
+  "notes": "Developer credit now appears only in Settings > About in the updated interface.",
   "edition": "personal"
 }
