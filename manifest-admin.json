@@ -1,12 +1,12 @@
 {
-  "minApk": 29960394,
-  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/5f4c76f44475a8964b0779c653ac75d734fb2d99/My-App.apk",
-  "apkSha256": "60eaa1bec6d994a0ce50d4e92c2855b57b7e7af14cb1ec18b0c0ad207601873f",
-  "v": 29962400,
-  "zip": "admin-29962400.zip",
-  "sha256": "34e8e8f4685b0fac8b5a863980091c44873138aaf0d57433bc6e500958ee6bdf",
-  "sig": "c0df19a678b53a58cff0aa059c4afb0c0893df157b1e08d9a71967cd7770c1ca68aca996d2970ab9756f504e4d1f15e4ae35de955a9341ccf39f73109fdea901",
-  "size": 844308,
-  "notes": "Faster sync, AUMS sign-in recovery, Mark as read clears notifications, private diagnostics, signed notices",
+  "minApk": 29962392,
+  "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
+  "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
+  "v": 29962420,
+  "zip": "admin-29962420.zip",
+  "sha256": "1499fd875873072941eb767865a04a3f50a1fa7cefd6c01e82f22b618f6ed7c9",
+  "sig": "fc400302f1e57ee30f97a39625aef63152c3f29454e0f66308d3b5c6d4f77172d643bf4d8c13c165adcfb348010f6c1d84590b532783cb4c483733df1834160b",
+  "size": 845576,
+  "notes": "Install the signed Android update for Firebase push support. Scheduled notification checks remain available.",
   "edition": "personal"
 }
