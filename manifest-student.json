@@ -2,11 +2,11 @@
   "minApk": 29962393,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29962430,
-  "zip": "student-29962430.zip",
-  "sha256": "142e4c6f7e6d97f28c0d52dc1e2736c3aeb3a8df095d11951a64741c29c9d340",
-  "sig": "72b3a4bc1f74fdf2e6170e2f037d1392d4d10851ae376eee1f448a9c2f715ebb5f28b8473faf262ffb91cc36c3eb87f72709c5a9a58f1b42d6f84db0f8d0b308",
-  "size": 828417,
-  "notes": "Fixes the false 'Background checks may be blocked' warning; instant notices now reach phones the admin hasn't linked",
+  "v": 29962440,
+  "zip": "student-29962440.zip",
+  "sha256": "f53328173802206261867f7e1d06213f784831a5290a5b23f4de5f79134efb2e",
+  "sig": "e4ae8d33fb8c8c29efbf2052dc935253ab899d044b94d42b79425f8ebef513c4cb9d379d9a2c9f196ce5f279acd755bf65579c87c545d9ff823653b8e8e8a20c",
+  "size": 829358,
+  "notes": "Admin notices now show as phone notifications even when the app is open; student inbox",
   "edition": "classmates"
 }
