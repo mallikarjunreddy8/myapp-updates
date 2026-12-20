@@ -2,11 +2,11 @@
   "minApk": 29960396,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "768c581fbc22a9b9ee47c0a9db5a2065e9e2e2664dafc6fbc7cb6abc4eb4cf0b",
-  "v": 29962346,
-  "zip": "student-29962346.zip",
-  "sha256": "181f98271b3b64f951591f770d47529097a22cbbc00ca4358ae3da3190a711ed",
-  "sig": "1840b2fb16fedec7e685ce4f6854542c682aa5d20cc9abd01110c6a289df7b0899b28bb3df8ff6367576f243d23b438ed03273709aa777298b3f7d74a13d900a",
-  "size": 822799,
-  "notes": "Developer credit now appears only in Settings > About in the updated interface.",
+  "v": 29962400,
+  "zip": "student-29962400.zip",
+  "sha256": "97e77d51112a0ca9008414663535dcd28c364ab65d10bb3ab614ea7c4fe21a11",
+  "sig": "f8b88b2b4a22a40dbdd8a0b70250e3731233b53236330d21aa20b2417d926935971e1e60b6cbd47960eee01768e76a38f83a6a4ada5e4a28cc64c97c9be60d07",
+  "size": 828200,
+  "notes": "Faster sync, AUMS sign-in recovery, Mark as read clears notifications, private diagnostics, signed notices",
   "edition": "classmates"
 }

@@ -2,11 +2,11 @@
   "minApk": 29960394,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/5f4c76f44475a8964b0779c653ac75d734fb2d99/My-App.apk",
   "apkSha256": "60eaa1bec6d994a0ce50d4e92c2855b57b7e7af14cb1ec18b0c0ad207601873f",
-  "v": 29962346,
-  "zip": "admin-29962346.zip",
-  "sha256": "97edab0e604369652741f072f491866becba6aa9a5aae1a763f6962816c2fcc0",
-  "sig": "063f970ba073693712b92c0ca2476a77fc3e8d007f80be6602663d09934499097693f3b23fd51bb226716fe90edb56a6ee97c5b4c4e4b76b4e131b825cbe3e0f",
-  "size": 838640,
-  "notes": "Developer credit now appears only in Settings > About in the updated interface.",
+  "v": 29962400,
+  "zip": "admin-29962400.zip",
+  "sha256": "34e8e8f4685b0fac8b5a863980091c44873138aaf0d57433bc6e500958ee6bdf",
+  "sig": "c0df19a678b53a58cff0aa059c4afb0c0893df157b1e08d9a71967cd7770c1ca68aca996d2970ab9756f504e4d1f15e4ae35de955a9341ccf39f73109fdea901",
+  "size": 844308,
+  "notes": "Faster sync, AUMS sign-in recovery, Mark as read clears notifications, private diagnostics, signed notices",
   "edition": "personal"
 }
