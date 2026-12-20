@@ -1,12 +1,12 @@
 {
-  "minApk": 29960396,
+  "minApk": 29962318,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "dccdf99dfa72975ba37c53676d157f9a4447baa4db260fb1d8ff9b56cde2db67",
-  "v": 29962326,
-  "zip": "student-29962326.zip",
-  "sha256": "9f80209d67bf7abecc5b844819ad5f0d6329df41cc71f81e761000d769c5d8e9",
-  "sig": "537baccaa5fb5def1d6a759e596e1a6bfd4df7d46052699e124d2b7bf6dc56c2d09e5f7fb1b5df0ea3be5bc5848f307cbc8909688991d5c232fccc1b81017d03",
+  "v": 29962332,
+  "zip": "student-29962332.zip",
+  "sha256": "8de14d4f7d048312a38cc2d1a1d9e7c6ccfe05e8a5008d3ceaca2022dddb4948",
+  "sig": "494767c17186686a31bd47e985e3c10f0a42c29b30465134ab79d07cb0e0a7120be07e081fe7b493e1cdb75d8f085c938706f103a5513bc06be669de518da807",
   "size": 822686,
-  "notes": "Background sync is now visible in Settings on older Android apps. Open it for the one-time upgrade to enable closed-app checks.",
+  "notes": "Students Portal 3.0.29 enables scheduled background checks. If Android prompts, choose Update to keep your data.",
   "edition": "classmates"
 }
