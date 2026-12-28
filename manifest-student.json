@@ -1,12 +1,12 @@
 {
-  "minApk": 29962393,
-  "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
-  "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29974430,
-  "zip": "releases/student-29974430.zip",
-  "sha256": "3967f5324553560fdaf0dda44f9b7d7333c57cd672a24043c4e05f209ff1e43e",
-  "sig": "ab0e3af6ce9ecd2e660e285a4b3363859e870648c0cc63725441c8cd826e9c57dacdc961d3b8fc3eca52cef5a8d0aa09364a408b384bd0a4ba08b2c494ae410e",
-  "size": 831903,
-  "notes": "Swipe sideways on wide Marks tables and the conversion form to see all scores and inputs.",
+  "minApk": 29974436,
+  "apk": "https://github.com/mallikarjunreddy8/myapp-updates/raw/c6fabfa26bb0a1886fb0df607d48f3ff99260cd6/releases/Students-Portal-29974436.apk",
+  "apkSha256": "adcc42bd3274a744fdb29b92b6e6e742f9e1032fa8ea1c614bf9a180fdd30fd1",
+  "v": 29974435,
+  "zip": "releases/student-29974435.zip",
+  "sha256": "e56e779fd764c17cbf8d59167ea9a5df6cee80da3749b2d15f54868e18cd56cf",
+  "sig": "20d105e87b45bd5b02462f04660cb82eaede5447f76de2784ab2cc5720aad24e40ec700949cdfd7760fd1bd8b2463ab11f9a996fa7ce242755142cb48e9b390a",
+  "size": 832258,
+  "notes": "Swipe horizontally inside Others > myAmrita > Marks. Install this Android update over the current app to update the portal view.",
   "edition": "classmates"
 }
