@@ -2,11 +2,11 @@
   "minApk": 29962392,
   "apkPersonal": "https://github.com/mallikarjunreddy8/myapp-private/raw/15f8cd56f8aede08e35730732c98517a760fa5aa/My-App.apk",
   "apkSha256": "d61f4a82d295220af5440959901dd184d336f91fecfe8914f60c06b8f25bdc0a",
-  "v": 29962673,
-  "zip": "releases/admin-29962673.zip",
-  "sha256": "bcc6bdf42f5c598379798b37ae6d457ab9791594baf4533592a92e82aac4c14d",
-  "sig": "00af424a319df3ae7fc5cfd04354eba89ed15f8dbb848f9a4299e677f30d9207b8f24ba472279990cb265517650d56d575434bc9fe4f2826cef45ee953f03009",
-  "size": 847035,
-  "notes": "The Sync icon spins only while myAmrita or AUMS is syncing. It stops when both finish, including after automatic sync or an error.",
+  "v": 29974430,
+  "zip": "releases/admin-29974430.zip",
+  "sha256": "bbe64974fa95c1199e38e4c37d472eb4624c8abc679ddf2520904fd27c172875",
+  "sig": "f93d91ad7e4b926c083329913e6e530b82a4d2e8545eb85daaddb020f7260aad30944d75521644ea4cccc4c0698593d598b67d24d0c5198e7f805493b983990a",
+  "size": 847277,
+  "notes": "Swipe sideways on wide Marks tables and the conversion form to see all scores and inputs.",
   "edition": "personal"
 }
