@@ -2,11 +2,11 @@
   "minApk": 29962393,
   "apk": "https://github.com/mallikarjunreddy8/myapp-updates/releases/download/students-latest/Amrita-BTech-Classmates.apk",
   "apkSha256": "4f4d888b774a2424fa2533a288b1382093f92dcf0c21e2a671a0a391b8c18899",
-  "v": 29963003,
-  "zip": "releases/student-29963003.zip",
-  "sha256": "6ec354e98bfd3ab3db624c7c0756a487946122d4e9fba6679b855e4ac422effd",
-  "sig": "571bff9bb919112cfeffc8828e9df5ba6641cc324845d94982e871cab2a649bfb10b5e3dbded580c2ad247e6b52bf56ddd6d5f660616a2272a9b9b940f94690b",
-  "size": 830502,
-  "notes": "Optional Star on GitHub invitation after a successful sync. You can also find the link in Settings > About.",
+  "v": 29974414,
+  "zip": "releases/student-29974414.zip",
+  "sha256": "ba504c5b0650c0386d5a9e4d3e177fc9411e01831bb15caa504519315572fee6",
+  "sig": "cbe3c3fea62f3a17913cd3fef7a00b4709bae5433a3c6df04791fba256bf283b553e7dbf7f7debfb665c7a5c1b5c49210793bb34c4c7b031ad3ba76483b4dc02",
+  "size": 831665,
+  "notes": "Adds Others > myAmrita > Marks. AUMS shows recent saved reports while refreshing and flags unpublished semester results.",
   "edition": "classmates"
 }
