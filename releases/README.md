@@ -1,6 +1,6 @@
 # Signed in-app updates
 
-**[Install Students Portal](https://mallikarjunreddy8.github.io/myapp-updates/releases/Students-Portal-29962667.apk)** · [Feature guide](../README.md)
+**[Install Students Portal](https://mallikarjunreddy8.github.io/myapp-updates/releases/Students-Portal-29974436.apk)** · [Feature guide](../README.md)
 
 Already installed? Use **Updates → Check for updates** in the app. The APK is the Android installer. The ZIP files are for the in-app updater.
 

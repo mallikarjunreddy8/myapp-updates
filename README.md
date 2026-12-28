@@ -2,13 +2,13 @@
 
 Check your next class, attendance, marks and semester results from one Android app. Connect **myAmrita** and **AUMS** to see your own records, then use the bell for academic alerts and class notices.
 
-**[Download Students Portal for Android](https://mallikarjunreddy8.github.io/myapp-updates/releases/Students-Portal-29962667.apk)** · [Screenshots and setup](https://mallikarjunreddy8.github.io/myapp-updates/) · [Update help](#updates-and-troubleshooting) · [Release files](releases/)
+**[Download Students Portal for Android](https://mallikarjunreddy8.github.io/myapp-updates/releases/Students-Portal-29974436.apk)** · [Screenshots and setup](https://mallikarjunreddy8.github.io/myapp-updates/) · [Update help](#updates-and-troubleshooting) · [Release files](releases/)
 
 > **Already installed?** Open **Updates → Check for updates → Install update**. Keep your existing installation so you retain your local data.
 
 ## Get started
 
-1. Download **Students-Portal-29962667.apk** from the link above. Check the source before installing and keep Play Protect enabled.
+1. Download **Students-Portal-29974436.apk** from the link above. Check the source before installing and keep Play Protect enabled.
 2. Open **Students Portal** and sign in to myAmrita. Connect AUMS for exam reports, grades and CGPA.
 3. Tap **Sync** on Home. Check each portal’s status in **Updates** if a record is missing.
 4. Allow notifications for reminders and notices. Choose your background check preferences under **Settings**.
